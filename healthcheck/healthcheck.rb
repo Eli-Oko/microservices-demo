@@ -1,6 +1,5 @@
 #!/usr/bin/env ruby
 
-# Check Health of each service
 ######################################
 require 'net/http'
 require 'optparse'
